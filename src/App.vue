@@ -7,7 +7,7 @@
 <style scoped>
 .welcome {
   color: var(--color-text);
-  width: 370px;
+  width: 400px;
   height: 41px;
   font-family: Alegreya;
   font-weight: 500;
