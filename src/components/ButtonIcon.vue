@@ -26,6 +26,6 @@ const { size = 13 } = defineProps<{ size?: number }>();
 }
 
 .button-icon:hover {
-  background: var(--color-fg-hover);
+  background: var(--color-bg-inactive);
 }
 </style>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { useMeditationStore } from "@/stores/meditation.store";
-import { onMounted } from "vue";
-import MeditationCard from "./MeditationCard.vue";
+import { useMeditationStore } from '@/stores/meditation.store';
+import { onMounted } from 'vue';
+import MeditationCard from './MeditationCard.vue';
 
 const store = useMeditationStore();
 
@@ -30,7 +30,6 @@ onMounted(() => {
   flex-wrap: wrap;
   justify-content: center;
   align-content: flex-start;
-  margin-top: 30px;
 }
 
 .list-item {
