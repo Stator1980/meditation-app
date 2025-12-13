@@ -3,6 +3,16 @@ import IconMeditionPleer from '@/icons/IconMeditionPleer.vue';
 import IconMeditionStat from '@/icons/IconMeditionStat.vue';
 import IconMeditionExit from '@/icons/IconMeditionExit.vue';
 import IconLogo from '@/icons/IconLogo.vue';
+import { useAuthStore } from '@/stores/auth.store';
+import { useRouter } from 'vue-router';
+
+const authStore = useAuthStore();
+const router = useRouter();
+
+function logout() {
+  authStore.clearToken();
+  router.push({ name: 'auth' });
+}
 </script>
 
 <template>
@@ -21,7 +31,7 @@ import IconLogo from '@/icons/IconLogo.vue';
       <img src="../icons/line.png" class="top-menu-rigth-line" alt="Line" />
       <div class="top-menu-rigth-button">
         <IconMeditionExit />
-        Выход
+        <a href="#" @click="logout">Выход</a>
       </div>
     </div>
   </div>

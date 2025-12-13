@@ -2,10 +2,12 @@
   --color-bg: #253334;
   --color-text: #ffffff;
   --color-text-inactive: #ffffff80;
+  --color-text-login: #bec2c2;
   --color-card-bg: #f7f3f0;
   --color-black: #000000;
   --color-bg-feeling: #ffffffe5;
   --color-bg-inactive: #3a343480;
+  --color-bt-green: #7c9a92;
 }
 
 *,

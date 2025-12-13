@@ -1,17 +1,44 @@
 <script setup lang="ts">
+import { useProfileStore } from '@/stores/profileStore';
 import FeelingCard from './FeelingCard.vue';
+import { useFeelingStore } from '@/stores/feeling.store';
+
+const profileStore = useProfileStore();
+const feelingStore = useFeelingStore();
+
+function setFeeling(type: string, value: number) {
+  feelingStore.add_feeling(type, value);
+}
 </script>
 
 <template>
   <div class="userprofile">
     <img src="../icons/profile.png" class="userprofile-photo" alt="Аватар" />
-    <div class="userprofile-welcome">Добро пожаловать, Наталья!</div>
+    <div class="userprofile-welcome">
+      Добро пожаловать, {{ profileStore.getProfile?.username }}!
+    </div>
     <div class="userprofile-heath">Как вы сегодня себя чувствуете?</div>
     <div class="userprofile-feelings">
-      <FeelingCard icon-name="calm.png"> Спокойно </FeelingCard>
-      <FeelingCard icon-name="relax.png">Раслаблено</FeelingCard>
-      <FeelingCard icon-name="focus.png">Фокусировано</FeelingCard>
-      <FeelingCard icon-name="anxious.png">Тревожно</FeelingCard>
+      <FeelingCard icon-name="calm.png">
+        <a href="#" @click="setFeeling('feeling_calm', 1)" class="userprofile-feelings-a"
+          >Спокойно</a
+        >
+      </FeelingCard>
+      <FeelingCard icon-name="relax.png">
+        <a href="#" @click="setFeeling('feeling_relax', 1)" class="userprofile-feelings-a"
+          >Раслаблено</a
+        >
+      </FeelingCard>
+      <FeelingCard icon-name="focus.png">
+        <a href="#" @click="setFeeling('feeling_focus', 1)" class="userprofile-feelings-a"
+          >Фокусировано</a
+        >
+      </FeelingCard>
+      <FeelingCard icon-name="anxious.png">
+        <a href="#" @click="setFeeling('feeling_anxiety', 1)" class="userprofile-feelings-a"
+          >Тревожно</a
+        >
+      </FeelingCard>
     </div>
   </div>
 </template>
@@ -46,5 +73,12 @@ import FeelingCard from './FeelingCard.vue';
   display: flex;
   gap: 15px;
   margin-top: 40px;
+}
+
+.userprofile-feelings-a {
+  font-weight: 400;
+  font-size: 12px;
+  color: var(--color-text);
+  text-decoration: none;
 }
 </style>
