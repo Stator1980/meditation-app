@@ -1,6 +1,13 @@
 :root {
   --color-bg: #253334;
   --color-text: #ffffff;
+  --color-text-inactive: #ffffff80;
+  --color-text-login: #bec2c2;
+  --color-card-bg: #f7f3f0;
+  --color-black: #000000;
+  --color-bg-feeling: #ffffffe5;
+  --color-bg-inactive: #3a343480;
+  --color-bt-green: #7c9a92;
 }
 
 *,
@@ -11,8 +18,7 @@
 }
 
 body {
-  background: var(--color-bg);
-  font-family: "Alegreya", serif;
+  font-family: 'Alegreya', serif;
   font-size: 14px;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
