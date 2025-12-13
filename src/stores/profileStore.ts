@@ -20,7 +20,7 @@ export const useProfileStore = defineStore('profile', () => {
 
   function clearProfile() {
     profile.value = undefined;
-    localStorage.localStorage.removeItem(PROFILE_STORE_KEY);
+    localStorage.removeItem(PROFILE_STORE_KEY);
   }
 
   const getProfile = computed(() => profile.value);
@@ -31,7 +31,7 @@ export const useProfileStore = defineStore('profile', () => {
       email,
       password,
     });
-    console.log(data.message);
+    // console.log(data.message);
     if (data.status == 'success') {
       setProfile(data.data.profile);
     }

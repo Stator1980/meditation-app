@@ -16,7 +16,7 @@ function onSubmit(event: Event) {
   }
   profileStore.register(form.value.username, form.value.email, form.value.password);
   form.value = {};
-  router.push({ name: 'auth' });
+  router.push({ name: 'login' });
 }
 </script>
 

@@ -18,9 +18,9 @@ export const router = createRouter({
       name: 'register',
     },
     {
-      path: '/auth',
+      path: '/login',
       component: () => import('@/views/AuthPage.vue'),
-      name: 'auth',
+      name: 'login',
     },
     {
       path: '/main',
@@ -37,7 +37,7 @@ export const router = createRouter({
 
 router.beforeEach((to) => {
   const authStore = useAuthStore();
-  if (!authStore.getToken && to.name != 'auth' && to.name != 'register') {
-    return { name: 'auth' };
+  if (!authStore.getToken && to.name != 'login' && to.name != 'register') {
+    return { name: 'login' };
   }
 });

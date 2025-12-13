@@ -11,7 +11,13 @@ export const useFeelingStore = defineStore('feeling', () => {
       value,
     });
     console.log(data.message);
-    console.log('Статус: ' + data.status);
+
+    if (data.status == 'success') {
+      console.log(data.data.stat);
+      return 'Ощущение сохранено!';
+    } else {
+      return 'Ощущение не сохранено!';
+    }
   }
 
   return { add_feeling };

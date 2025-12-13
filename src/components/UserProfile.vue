@@ -7,7 +7,8 @@ const profileStore = useProfileStore();
 const feelingStore = useFeelingStore();
 
 function setFeeling(type: string, value: number) {
-  feelingStore.add_feeling(type, value);
+  const message = feelingStore.add_feeling(type, value);
+  console.log(message);
 }
 </script>
 
