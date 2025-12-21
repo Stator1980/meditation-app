@@ -21,7 +21,7 @@ function logout() {
     <div class="top-menu-rigth">
       <div class="top-menu-rigth-button">
         <IconMeditionPleer />
-        <RouterLink active-class="active-link" :to="`/`"> Медитация </RouterLink>
+        <RouterLink active-class="active-link" :to="`/main`"> Медитация </RouterLink>
       </div>
       <img src="../icons/line.png" class="top-menu-rigth-line" alt="Line" />
       <div class="top-menu-rigth-button">
@@ -42,6 +42,7 @@ function logout() {
   display: flex;
   justify-content: space-between;
   max-height: 180px;
+  width: 100%;
 }
 
 .top-menu-logo {

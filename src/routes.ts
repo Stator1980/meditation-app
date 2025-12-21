@@ -28,6 +28,11 @@ export const router = createRouter({
       name: 'main',
     },
     {
+      path: '/meditetion',
+      component: () => import('@/views/MeditetionPage.vue'),
+      name: 'meditetion',
+    },
+    {
       path: '/stat',
       component: () => import('@/views/MeditionStat.vue'),
     },

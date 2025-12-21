@@ -1,17 +1,35 @@
 <script setup lang="ts">
-import IconPleer from "@/icons/IconPleer.vue";
-import ButtonIcon from "./ButtonIcon.vue";
-import LabelCard from "./LabelCard.vue";
+import IconPleer from '@/icons/IconPleer.vue';
+import ButtonIcon from './ButtonIcon.vue';
+import LabelCard from './LabelCard.vue';
+import { useRouter } from 'vue-router';
+import type { Meditation } from '@/interfaces/meditation.interface';
+
+const router = useRouter();
+const MEDITETION_STORE_KEY = 'meditetion-store';
 
 const {
-  title = "пусто",
-  description = "нет",
+  title = 'пусто',
+  description = 'нет',
   duration_min = 5,
 } = defineProps<{
   title: string;
   description: string;
   duration_min: number;
 }>();
+
+function playMeditation() {
+  const med = <Meditation>{
+    title: title,
+    description: description,
+    duration_min: duration_min,
+  };
+
+  console.log(med);
+  localStorage.setItem(MEDITETION_STORE_KEY, JSON.stringify(med));
+
+  router.push({ name: 'meditetion' });
+}
 </script>
 
 <template>
@@ -20,7 +38,7 @@ const {
       <LabelCard class-name="large">{{ title }}</LabelCard>
       <LabelCard class-name="middle">{{ description }}</LabelCard>
       <div class="card-bottom">
-        <ButtonIcon>
+        <ButtonIcon @click="playMeditation">
           Начать
           <IconPleer />
         </ButtonIcon>

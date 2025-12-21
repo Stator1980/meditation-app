@@ -8,6 +8,11 @@
   --color-bg-feeling: #ffffffe5;
   --color-bg-inactive: #3a343480;
   --color-bt-green: #7c9a92;
+  --color-stat-med: #69b09c;
+  --color-stat-calm: #69b069;
+  --color-stat-relax: #69a1b0;
+  --color-stat-focus: #9cb069;
+  --color-stat-anxiety: #b0696a;
 }
 
 *,
