@@ -1,6 +1,18 @@
 :root {
   --color-bg: #253334;
   --color-text: #ffffff;
+  --color-text-inactive: #ffffff80;
+  --color-text-login: #bec2c2;
+  --color-card-bg: #f7f3f0;
+  --color-black: #000000;
+  --color-bg-feeling: #ffffffe5;
+  --color-bg-inactive: #3a343480;
+  --color-bt-green: #7c9a92;
+  --color-stat-med: #69b09c;
+  --color-stat-calm: #69b069;
+  --color-stat-relax: #69a1b0;
+  --color-stat-focus: #9cb069;
+  --color-stat-anxiety: #b0696a;
 }
 
 *,
@@ -11,8 +23,7 @@
 }
 
 body {
-  background: var(--color-bg);
-  font-family: "Alegreya", serif;
+  font-family: 'Alegreya', serif;
   font-size: 14px;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
